@@ -1,0 +1,9 @@
+/bin/
+/tmp/
+__debug_bin*
+*.test
+coverage.out
+.DS_Store
+.env
+.env.*
+!.env.example
